@@ -1,0 +1,7 @@
+Book [Title: The Little Prince, Author: Antoine de Saint-Exupéry, Pages: 112, Publisher: Pegasus]
+Novel [Title: The Eye of Minds, Author: James Dashner, Genre: Science Fiction, Pages: 304, Publisher: Pegasus]
+Magazine [Title: National Geographic, Issue Number: 2024, Publication Date: November 2024, Pages: 123, Publisher: NatGeo]
+TechnicalJournal [Title: IEEE Transactions on Neural Networks, Scope: Artificial Intelligence and Machine Learning, Impact Factor: 11.23, Volume: 32, Issue: 4, Year: 2024, Pages: 150, Publisher: IEEE]
+Textbook [Title: Modern Physics for Scientists and Engineers, Subject: Physics, Academic Level: Undergraduate, Pages: 850, Publisher: Pearson Education]
+ComicBook [Title: Spider-Man, Author: Stan Lee, Illustrator: Steve Ditko, Pages: 50, Publisher: Marvel]
+EBook [Title: Clean Code, Author: Robert C. Martin, File Format: PDF, Pages: 464, Publisher: Prentice Hall]
